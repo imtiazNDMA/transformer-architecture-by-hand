@@ -95,7 +95,11 @@ PROGRESS = {                                             # notebook: (finished b
     "01": ({*BOXES, "pos"}, set()),                      # the destination
     "02": (set(), EMBED),
     "03": (EMBED, {"pos"}),
+    "04": ({*EMBED, "pos"}, {"enc_att", "dec_att", "cross_att"}),
     "05": ({*EMBED, "pos"}, {"enc_att"}),
+    "06": ({*EMBED, "pos", "enc_att"}, {"dec_att"}),
+    "07": ({*EMBED, "pos"}, {"enc_att", "dec_att"}),
+    "08": ({*EMBED, "pos", "enc_att", "dec_att"}, {"cross_att"}),
 }
 
 images = Path(__file__).resolve().parent.parent / "docs" / "images"

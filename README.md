@@ -10,7 +10,11 @@ A sequel to [Deep Learning from Scratch](https://github.com/imtiazNDMA/deep-lear
 | 01 | [`01_the_big_picture`](course/1_text_to_vectors/01_the_big_picture.ipynb) | name every box of the diagram, and score the task honestly |
 | 02 | [`02_tokens_and_embeddings`](course/1_text_to_vectors/02_tokens_and_embeddings.ipynb) | turn text into ids, batches and vectors |
 | 03 | [`03_positional_encoding`](course/1_text_to_vectors/03_positional_encoding.ipynb) | tell the model where each token stands |
+| 04 | [`04_attention_intuition`](course/2_attention/04_attention_intuition.ipynb) | see attention as a soft lookup |
 | 05 | [`05_scaled_dot_product_attention`](course/2_attention/05_scaled_dot_product_attention.ipynb) | calculate attention by hand and write it in NumPy |
+| 06 | [`06_masking`](course/2_attention/06_masking.ipynb) | hide padding and the future, and prove that it works |
+| 07 | [`07_multi_head_attention`](course/2_attention/07_multi_head_attention.ipynb) | split, attend and join several heads at once |
+| 08 | [`08_cross_attention`](course/2_attention/08_cross_attention.ipynb) | let the decoder read the encoder |
 
 ```bash
 uv sync
