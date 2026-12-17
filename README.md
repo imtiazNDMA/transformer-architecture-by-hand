@@ -3,10 +3,37 @@
 Build the full encoder-decoder transformer from scratch in NumPy, one box of the diagram at a time.
 A sequel to [Deep Learning from Scratch](https://github.com/imtiazNDMA/deep-learning-from-scratch).
 
-**Status:** in progress, following the [course design](docs/superpowers/specs/2026-12-17-transformer-course-design.md).
+One question drives the whole course:
+
+> **How can a machine read `December 17, 2026` and write `2026-12-17`, *without being told the rule*?**
+
+![Where the trained model looks while it writes each character](docs/images/attention.png)
+
+*Rows: the character being written. Columns: what the model reads. Nobody programmed this: it appears during about a minute of training on an ordinary CPU.*
+
+- **Nothing is hidden.** Every box is calculated by hand, written in NumPy, drawn, and checked, including every backward pass.
+- **It really works.** 33,483 parameters, 7,000 training dates, and 99.8 to 100 % of unseen dates completely right (3 random starts).
+- **It is honest.** Claims are tested, and notebooks say so when a famous improvement did not help our small model.
+- **You finish by building it yourself:** a capstone in seven stages, each with automatic checks.
+
+**You need** basic Python and NumPy, matrix products, and the idea of gradient descent (the first course covers all of it).
+
+## Quick start
+
+You need [uv](https://docs.astral.sh/uv/). In the folder of this repository:
+
+```bash
+uv sync
+uv run jupyter lab
+```
+
+Solve the exercises in [`student/`](student), and compare with [`course/`](course), which contains the solutions and the instructor notes. No internet or graphics processor is needed after the installation.
+
+## Course map
 
 | | Notebook | You learn to |
 |:-:|---|---|
+| 00 | [`00_live_lecture`](course/0_live_lecture/00_live_lecture.ipynb) | the whole story in a 2-hour class, with live training |
 | 01 | [`01_the_big_picture`](course/1_text_to_vectors/01_the_big_picture.ipynb) | name every box of the diagram, and score the task honestly |
 | 02 | [`02_tokens_and_embeddings`](course/1_text_to_vectors/02_tokens_and_embeddings.ipynb) | turn text into ids, batches and vectors |
 | 03 | [`03_positional_encoding`](course/1_text_to_vectors/03_positional_encoding.ipynb) | tell the model where each token stands |
@@ -25,15 +52,13 @@ A sequel to [Deep Learning from Scratch](https://github.com/imtiazNDMA/deep-lear
 | 16 | [`16_gpt_and_bert`](course/5_beyond_the_original/16_gpt_and_bert.ipynb) | keep one half of the diagram: a GPT that invents dates, a BERT that fills gaps |
 | 17 | [`17_modern_transformers`](course/5_beyond_the_original/17_modern_transformers.ipynb) | swap in pre-norm, RMSNorm, SwiGLU and RoPE, and write a KV cache |
 | 18 | [`18_pytorch_implementation`](course/5_beyond_the_original/18_pytorch_implementation.ipynb) | show that PyTorch computes exactly what you wrote |
+| 19 | [`19_student_exercises`](course/6_assessment/19_student_exercises.ipynb) | prove it: questions, calculations, bugs, and the capstone |
 
 From notebook 14 on, the notebooks import [`transformer.py`](transformer.py): the same code in one file. Notebook 13 checks that both agree.
 
-```bash
-uv sync
-uv run jupyter lab
-```
+## For maintainers
 
-Edit only `course/`. After changing a notebook:
+The plan behind the course is in the [design document](docs/superpowers/specs/2026-12-17-transformer-course-design.md). Edit only `course/`. After changing a notebook:
 
 ```bash
 uv run python scripts/clean_notebooks.py   # drop widget state
