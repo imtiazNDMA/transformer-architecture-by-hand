@@ -1,6 +1,6 @@
 # Transformer Architecture by Hand: course design
 
-**Status: waiting for approval.** Items marked *(call)* are proposals, not things the course owner asked for.
+**Status: approved.** Items marked *(call)* are proposals, not things the course owner asked for.
 
 ## 1. Intent
 
@@ -51,7 +51,7 @@ Dates are generated in NumPy (1950 to about 2049). There are 43 tokens: 40 chara
 
 The model follows the diagram: **post-norm** (Add & Norm after each sublayer), sinusoidal positions, ReLU feed-forward, separate input and output embeddings.
 
-**Default** *(call)*: `d_model = 32`, 4 heads, 1 encoder layer, 1 decoder layer, feed-forward 128. That is 33,867 parameters. The code accepts any number of layers.
+**Default** *(call)*: `d_model = 32`, 4 heads, 1 encoder layer, 1 decoder layer, feed-forward 128. That is 33,867 parameters in the test version below. The notebooks leave out the biases in attention: 33,483 parameters, also 100 % (2 seeds). The code accepts any number of layers.
 
 A throwaway NumPy version was run on the owner's computer, CPU only, batch 64, Adam with warm-up and decay, 7,000 training pairs, 500 test pairs with unseen dates:
 

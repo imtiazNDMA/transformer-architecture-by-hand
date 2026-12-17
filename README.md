@@ -15,6 +15,9 @@ A sequel to [Deep Learning from Scratch](https://github.com/imtiazNDMA/deep-lear
 | 06 | [`06_masking`](course/2_attention/06_masking.ipynb) | hide padding and the future, and prove that it works |
 | 07 | [`07_multi_head_attention`](course/2_attention/07_multi_head_attention.ipynb) | split, attend and join several heads at once |
 | 08 | [`08_cross_attention`](course/2_attention/08_cross_attention.ipynb) | let the decoder read the encoder |
+| 09 | [`09_add_norm_and_feed_forward`](course/3_full_architecture/09_add_norm_and_feed_forward.ipynb) | keep deep stacks alive, and let each token think |
+| 10 | [`10_encoder_and_decoder_layers`](course/3_full_architecture/10_encoder_and_decoder_layers.ipynb) | wire the boxes into layers, and find silent wiring mistakes |
+| 11 | [`11_the_full_forward_pass`](course/3_full_architecture/11_the_full_forward_pass.ipynb) | run the whole diagram, from text to probabilities |
 
 ```bash
 uv sync

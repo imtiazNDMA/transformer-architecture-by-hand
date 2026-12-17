@@ -91,6 +91,8 @@ def draw(done, now, path):
 
 
 EMBED = {"emb_in", "emb_out"}
+ATTENTION = {"enc_att", "dec_att", "cross_att"}
+ADD_NORM_FF = {"enc_norm1", "enc_ff", "enc_norm2", "dec_norm1", "dec_norm2", "dec_ff", "dec_norm3"}
 PROGRESS = {                                             # notebook: (finished boxes, today's boxes)
     "01": ({*BOXES, "pos"}, set()),                      # the destination
     "02": (set(), EMBED),
@@ -100,6 +102,9 @@ PROGRESS = {                                             # notebook: (finished b
     "06": ({*EMBED, "pos", "enc_att"}, {"dec_att"}),
     "07": ({*EMBED, "pos"}, {"enc_att", "dec_att"}),
     "08": ({*EMBED, "pos", "enc_att", "dec_att"}, {"cross_att"}),
+    "09": ({*EMBED, "pos", *ATTENTION}, ADD_NORM_FF),
+    "10": ({*EMBED, "pos"}, {*ATTENTION, *ADD_NORM_FF}),
+    "11": ({*EMBED, "pos", *ATTENTION, *ADD_NORM_FF}, {"linear", "softmax"}),
 }
 
 images = Path(__file__).resolve().parent.parent / "docs" / "images"
