@@ -22,6 +22,9 @@ A sequel to [Deep Learning from Scratch](https://github.com/imtiazNDMA/deep-lear
 | 13 | [`13_backprop_through_the_model`](course/4_training/13_backprop_through_the_model.ipynb) | do the same for every box, and check every gradient |
 | 14 | [`14_training`](course/4_training/14_training.ipynb) | train it, and watch attention appear |
 | 15 | [`15_decoding_and_looking_inside`](course/4_training/15_decoding_and_looking_inside.ipynb) | see how it writes, where it looks and what it really needs |
+| 16 | [`16_gpt_and_bert`](course/5_beyond_the_original/16_gpt_and_bert.ipynb) | keep one half of the diagram: a GPT that invents dates, a BERT that fills gaps |
+| 17 | [`17_modern_transformers`](course/5_beyond_the_original/17_modern_transformers.ipynb) | swap in pre-norm, RMSNorm, SwiGLU and RoPE, and write a KV cache |
+| 18 | [`18_pytorch_implementation`](course/5_beyond_the_original/18_pytorch_implementation.ipynb) | show that PyTorch computes exactly what you wrote |
 
 From notebook 14 on, the notebooks import [`transformer.py`](transformer.py): the same code in one file. Notebook 13 checks that both agree.
 
