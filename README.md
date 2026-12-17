@@ -18,6 +18,12 @@ A sequel to [Deep Learning from Scratch](https://github.com/imtiazNDMA/deep-lear
 | 09 | [`09_add_norm_and_feed_forward`](course/3_full_architecture/09_add_norm_and_feed_forward.ipynb) | keep deep stacks alive, and let each token think |
 | 10 | [`10_encoder_and_decoder_layers`](course/3_full_architecture/10_encoder_and_decoder_layers.ipynb) | wire the boxes into layers, and find silent wiring mistakes |
 | 11 | [`11_the_full_forward_pass`](course/3_full_architecture/11_the_full_forward_pass.ipynb) | run the whole diagram, from text to probabilities |
+| 12 | [`12_backprop_through_attention`](course/4_training/12_backprop_through_attention.ipynb) | send the error back through attention, by hand |
+| 13 | [`13_backprop_through_the_model`](course/4_training/13_backprop_through_the_model.ipynb) | do the same for every box, and check every gradient |
+| 14 | [`14_training`](course/4_training/14_training.ipynb) | train it, and watch attention appear |
+| 15 | [`15_decoding_and_looking_inside`](course/4_training/15_decoding_and_looking_inside.ipynb) | see how it writes, where it looks and what it really needs |
+
+From notebook 14 on, the notebooks import [`transformer.py`](transformer.py): the same code in one file. Notebook 13 checks that both agree.
 
 ```bash
 uv sync
