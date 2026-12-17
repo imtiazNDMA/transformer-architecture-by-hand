@@ -1,0 +1,26 @@
+# Transformer Architecture by Hand
+
+Build the full encoder-decoder transformer from scratch in NumPy, one box of the diagram at a time.
+A sequel to [Deep Learning from Scratch](https://github.com/imtiazNDMA/deep-learning-from-scratch).
+
+**Status:** in progress, following the [course design](docs/superpowers/specs/2026-12-17-transformer-course-design.md).
+
+| | Notebook | You learn to |
+|:-:|---|---|
+| 01 | [`01_the_big_picture`](course/1_text_to_vectors/01_the_big_picture.ipynb) | name every box of the diagram, and score the task honestly |
+| 02 | [`02_tokens_and_embeddings`](course/1_text_to_vectors/02_tokens_and_embeddings.ipynb) | turn text into ids, batches and vectors |
+| 03 | [`03_positional_encoding`](course/1_text_to_vectors/03_positional_encoding.ipynb) | tell the model where each token stands |
+| 05 | [`05_scaled_dot_product_attention`](course/2_attention/05_scaled_dot_product_attention.ipynb) | calculate attention by hand and write it in NumPy |
+
+```bash
+uv sync
+uv run jupyter lab
+```
+
+Edit only `course/`. After changing a notebook:
+
+```bash
+uv run python scripts/clean_notebooks.py   # drop widget state
+uv run python scripts/make_student.py      # regenerate student/
+uv run python scripts/make_figures.py      # redraw docs/images/
+```
