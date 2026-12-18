@@ -20,9 +20,11 @@ One question drives the whole course:
 
 ## Quick start
 
-You need [uv](https://docs.astral.sh/uv/). In the folder of this repository:
+You need [uv](https://docs.astral.sh/uv/).
 
 ```bash
+git clone https://github.com/imtiazNDMA/transformer-architecture-by-hand.git
+cd transformer-architecture-by-hand
 uv sync
 uv run jupyter lab
 ```
